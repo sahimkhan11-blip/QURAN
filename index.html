@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Holy Quran - Premium</title>
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,700&family=Cinzel:wght@400;700&family=Hind+Siliguri:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="header-content">
+            <div class="logo-container">
+                <h1 class="english-title">THE HOLY QURAN</h1>
+                <h2 class="arabic-title">القرآن الكريم</h2>
+            </div>
+        </div>
+    </header>
+
+    <div class="container">
+        
+        <section id="surahListView" class="view-section">
+            <div class="search-box-wrapper">
+                <input type="text" id="searchInput" placeholder="সূরা খুঁজুন / Search Surah...">
+                <span class="search-icon">🔍</span>
+            </div>
+
+            <div id="favoritesSection" class="hidden">
+                <h3 class="section-title">❤️ প্রিয় তালিকা (Favorites)</h3>
+                <div id="favGrid" class="surah-grid"></div>
+                <div class="divider"></div>
+            </div>
+
+            <h3 class="section-title">সব সূরা</h3>
+            <div id="surahGrid" class="surah-grid">
+                <div style="color:white; text-align:center;">লোড হচ্ছে...</div>
+            </div>
+        </section>
+
+        <section id="surahReaderView" class="view-section hidden">
+            <div class="glass-nav">
+                <button id="backBtn" class="nav-btn">
+                    <span class="icon">❮</span> ফিরে যান
+                </button>
+                
+                <div class="audio-wrapper">
+                    <button id="playBtn" class="play-btn">
+                        <span class="play-icon">▶</span> তিলাওয়াত শুনুন
+                    </button>
+                    <audio id="quranAudio" hidden></audio>
+                </div>
+            </div>
+
+            <div class="surah-header-info">
+                <h1 id="readerTitle">সূরা নাম</h1>
+                <div class="meta-badge" id="readerSubtitle">তথ্য</div>
+            </div>
+            
+            <div id="ayahArea" class="ayah-area"></div>
+        </section>
+
+    </div>
+
+    <footer class="app-footer">
+        <p>Developed by <span class="dev-name">Sahim</span></p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
